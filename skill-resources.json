@@ -1,0 +1,90 @@
+{
+  "name": "Linen Ink Illustrations",
+  "version": "1.1.0",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1117,
+      "sha256": "1de7041d87ab47ff5a2caa3e35f21a5a4f959cc1475edb745e00fa3cb7a8e9e9"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1243,
+      "sha256": "bfd88d6ec1899fe9cce8563c05415d9f844f666a6378f96cc61efe75332e7a46"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 13210,
+      "sha256": "65f3ab15e40e464214f8c69eb0b5159a4d414a994f5b23cabe58f5b52581f924"
+    },
+    {
+      "id": "resource:examples/01-seaside-doorway-villa.svg",
+      "path": "examples/01-seaside-doorway-villa.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 25381,
+      "sha256": "65aae43974034668112d30cdc7f9a4c1cac5daa9cf5823306c9f93b1fffc9bdf"
+    },
+    {
+      "id": "resource:examples/02-cloud-chime-garden.svg",
+      "path": "examples/02-cloud-chime-garden.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 10733,
+      "sha256": "aa9024401844932f7a10d76b4e16e2cd6cb99e7348a1850a19c62cbfc3a122e0"
+    },
+    {
+      "id": "resource:examples/03-cloche-alpine-peak.svg",
+      "path": "examples/03-cloche-alpine-peak.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 9325,
+      "sha256": "57329010577774b19d3a4663d7fe7e3ab59880235ac3cc52c1ebd99c8ce26963"
+    },
+    {
+      "id": "resource:examples/04-blooming-herbarium-folio.svg",
+      "path": "examples/04-blooming-herbarium-folio.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 26111,
+      "sha256": "c0780c5dfb538208ee8c12b529082d4427536df466f095d5b3a036b4c1ccccff"
+    },
+    {
+      "id": "resource:examples/05-tidewater-hourglass.svg",
+      "path": "examples/05-tidewater-hourglass.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 15662,
+      "sha256": "966fee5d47ff0555e3d417ff05ce749a92736f25eb790c0d1b26047dc8cf74d4"
+    },
+    {
+      "id": "resource:examples/06-teacup-airship.svg",
+      "path": "examples/06-teacup-airship.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 19195,
+      "sha256": "4eac60354fe0858673d7f6ebb15ea56c2b2bea026f45f34b6518d8af1078cc0c"
+    },
+    {
+      "id": "resource:presets/canvas-frame-240px.svg",
+      "path": "presets/canvas-frame-240px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1272,
+      "sha256": "56adfe93c71d38cafd2b4995109f00710bee4c273362628b24de46fb00f29edc"
+    },
+    {
+      "id": "resource:scripts/illustration_audit.py",
+      "path": "scripts/illustration_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 21929,
+      "sha256": "6db86588754db13d26161afee35c53778fe2834b5384b9fbbc1a790a2dbb37a4"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 1275,
+      "sha256": "7adc4f1d38b4a0cef76462f314a5ae521e8cdc3f0f81aa5e44c19c63ccc05cd7"
+    }
+  ]
+}

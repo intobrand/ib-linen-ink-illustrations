@@ -1,0 +1,65 @@
+{
+  "name": "ib-linen-ink-illustrations",
+  "display_name": "Linen Ink Illustrations",
+  "version": "1.1.0",
+  "medium": "pure-vector-svg",
+  "canvas": {
+    "width": 240,
+    "height": 240,
+    "safe_inset": 24,
+    "background_mode": "transparent"
+  },
+  "style": {
+    "audit_mode": "flat-editorial",
+    "polarities": [
+      "light"
+    ],
+    "primary_polarity": "light",
+    "forbid_arc_commands": true,
+    "forbid_filters": true,
+    "max_primitives": 260
+  },
+  "surfaces": {
+    "light": {
+      "bg": "#FFFFFF",
+      "warm_paper": "#F9F8F5",
+      "label": "#191514"
+    }
+  },
+  "palette_tiers": {
+    "rest_linen": [
+      "#FFF9EC",
+      "#F3EBD8",
+      "#DDD4C4",
+      "#EDF7FC"
+    ],
+    "high_purity_editorial": [
+      "#FA5024",
+      "#EA2E59",
+      "#FF7BA9",
+      "#FFB5CA",
+      "#FFBE18",
+      "#FFE46B",
+      "#1F96FA",
+      "#234ED8",
+      "#139D91",
+      "#6EE0D8",
+      "#8BC724",
+      "#1E9F62",
+      "#8E6BE8",
+      "#C7B2FA"
+    ],
+    "ink_lines": {
+      "primary_contour": "#191514",
+      "secondary_detail": "#3D3532"
+    }
+  },
+  "stroke_scale": {
+    "primary_contour_px": 1.25,
+    "secondary_detail_px": 0.72,
+    "micro_accent_px": 0.58,
+    "line_cap": "round",
+    "line_join": "round"
+  },
+  "library_size": 30
+}

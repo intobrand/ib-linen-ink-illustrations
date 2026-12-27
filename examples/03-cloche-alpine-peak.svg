@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <title>Cloche Alpine Peak</title>
+  <g id="layer-ground">
+    <path d="M 42 208 L 198 208" stroke="#191514" stroke-width="1.25" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <clipPath id="li-v03-cloche-clip">
+      <path d="M 52 158 L 52 114 C 52 72 80 56 120 56 C 160 56 188 72 188 114 L 188 158 Z"/>
+    </clipPath>
+  </defs>
+  <g id="layer-cloche-back">
+    <circle cx="120" cy="40" r="6.8" fill="#FFBE18" stroke="#191514" stroke-width="1.25"/>
+    <path d="M 115 46.5 L 125 46.5 L 126.5 55 L 113.5 55 Z" fill="#FFF9EC" stroke="#191514" stroke-width="1.15" stroke-linejoin="round"/>
+    <path d="M 117 37.5 C 118.2 36 120.2 35.8 122 36.6" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 50 158 L 50 114 C 50 71 79 55 120 55 C 161 55 190 71 190 114 L 190 158 Z" fill="#EDF7FC" fill-opacity="0.72"/>
+  </g>
+  <g id="layer-surreal-mountain" clip-path="url(#li-v03-cloche-clip)">
+    <!-- Radiant Sun Halo + Vermilion-Saffron Sun -->
+    <circle cx="152" cy="84" r="14.5" fill="#FFE46B" opacity="0.58"/>
+    <circle cx="152" cy="84" r="10.2" fill="#FA5024" stroke="#191514" stroke-width="1.1"/>
+    <circle cx="152" cy="84" r="5.6" fill="#FFBE18"/>
+    <!-- Distant Iris-Violet Back Peaks -->
+    <path d="M 48 158 L 76 102 L 100 124 L 138 92 L 182 158 Z" fill="#8E6BE8" stroke="#191514" stroke-width="1.15" stroke-linejoin="round"/>
+    <path d="M 76 102 L 88 134 L 100 124 Z" fill="#C7B2FA" opacity="0.6"/>
+    <path d="M 138 92 L 154 134 L 178 158 L 138 128 Z" fill="#C7B2FA" opacity="0.55"/>
+    <path d="M 76 102 L 69 115 L 75 112 L 79 116 L 83 111 Z" fill="#FFF9EC" stroke="#3D3532" stroke-width="0.7" stroke-linejoin="round"/>
+    <path d="M 138 92 L 131 106 L 137 103 L 141 107 L 146 102 Z" fill="#FFF9EC" stroke="#3D3532" stroke-width="0.7" stroke-linejoin="round"/>
+    <!-- Hero Twin-Ridge Sculpted Mountain with True Snowmelt Valley Saddle -->
+    <path d="M 54 158 C 70 132 86 98 101 79 C 107 88 111 96 114 102 C 119 98 123 95 128 91 C 142 110 158 135 174 158 Z" fill="#FA5024" stroke="#191514" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M 101 79 C 105 94 109 108 111 122 L 114 102 C 111 96 107 88 101 79 Z" fill="#FFBE18" opacity="0.86"/>
+    <path d="M 128 91 C 136 112 146 135 156 158 L 174 158 C 158 135 142 110 128 91 Z" fill="#FFBE18" opacity="0.84"/>
+    <path d="M 101 79 C 96 86 91 93 87 100 L 95 95 L 101 102 L 106 96 L 114 102 C 110 94 106 86 101 79 Z" fill="#FFF9EC" stroke="#191514" stroke-width="0.95" stroke-linejoin="round"/>
+    <path d="M 128 91 C 123 95 119 98 114 102 L 122 104 L 128 109 L 133 103 L 138 106 C 134 100 131 95 128 91 Z" fill="#FFF9EC" stroke="#191514" stroke-width="0.9" stroke-linejoin="round"/>
+    <!-- Delicate Woodblock Ridge Engraving Lines -->
+    <path d="M 85 110 L 97 106 M 80 118 L 94 113 M 74 126 L 91 120 M 69 134 L 86 128" stroke="#191514" stroke-width="0.72" opacity="0.65" stroke-linecap="round"/>
+    <path d="M 134 114 L 146 119 M 138 122 L 151 127 M 143 130 L 157 136" stroke="#3D3532" stroke-width="0.72" opacity="0.55" stroke-linecap="round"/>
+    <!-- True Alpine Waterfall Originating from Snowmelt Valley Saddle -->
+    <path d="M 111.5 102 C 110 114 107 124 109 134 C 103 139 102 146 108 151 C 102 154 96 156 92 158 L 136 158 C 132 154 126 151 121 148 C 123 141 120 134 118 126 C 116.5 118 117 110 116.5 102 Z" fill="#1F96FA" stroke="#191514" stroke-width="1.0" stroke-linejoin="round"/>
+    <path d="M 113.5 105 C 112.5 114 111.5 122 112.5 130 M 115.5 108 C 115 115 114.5 122 115.5 129" stroke="#FFFFFF" stroke-width="1.15" stroke-linecap="round"/>
+    <path d="M 105 133 C 107 129 112 129 114 132 C 117 129 122 130 123 134 C 118 136 109 136 105 133 Z" fill="#FFFFFF" stroke="#3D3532" stroke-width="0.65"/>
+    <path d="M 94 158 C 98 151 106 147 115 147 C 125 147 132 151 136 158 Z" fill="#234ED8" stroke="#191514" stroke-width="0.85"/>
+    <path d="M 103 151 Q 114 148 125 151 M 99 155 Q 115 151.5 130 155" stroke="#6EE0D8" stroke-width="1.05" stroke-linecap="round"/>
+    <!-- Rolling Chartreuse & Emerald Hills -->
+    <path d="M 48 158 C 56 140 76 135 96 146 C 101 149 104 153 105 158 Z" fill="#8BC724" stroke="#191514" stroke-width="1.15" stroke-linejoin="round"/>
+    <path d="M 127 158 C 131 151 138 145 148 141 C 164 134 180 139 192 158 Z" fill="#1E9F62" stroke="#191514" stroke-width="1.15" stroke-linejoin="round"/>
+    <path d="M 146 142 C 162 136 178 141 190 158 L 164 158 C 158 151 152 146 146 142 Z" fill="#8BC724" opacity="0.65"/>
+    <path d="M 58 148 Q 74 144 90 151 M 142 151 Q 158 146 176 152" stroke="#3D3532" stroke-width="0.68" opacity="0.55" stroke-linecap="round"/>
+    <!-- SINGLE LYRICAL SWIRLING EDITORIAL MIST RIBBON (S-Curve Tail with Soft Puff Curls, Zero Stacked Bars!) -->
+    <path d="M 50 128 C 57 121 68 120 75 124 C 81 119 92 121 95 127 C 99 128 100 132 95 133 C 86 134 78 131 70 133 C 62 135 54 133 50 132 Z" fill="#FFF9EC" stroke="#191514" stroke-width="0.88" stroke-linejoin="round"/>
+    <path d="M 75 125 C 80 124 85 126 87 129" stroke="#3D3532" stroke-width="0.65" stroke-linecap="round"/>
+    <path d="M 131 124 C 136 116 149 114 157 119 C 163 111 178 111 190 118 L 190 128 C 178 129 166 126 158 129 C 149 132 137 130 131 124 Z" fill="#FFF9EC" stroke="#191514" stroke-width="0.88" stroke-linejoin="round"/>
+    <path d="M 157 119 C 152 121 150 124 151 127" stroke="#3D3532" stroke-width="0.65" stroke-linecap="round"/>
+    <path d="M 139 124 C 144 121 149 122 152 124" stroke="#3D3532" stroke-width="0.62" opacity="0.7" stroke-linecap="round"/>
+    <!-- Conifer Clusters -->
+    <path d="M 62 149 L 67 135 L 72 149 Z" fill="#139D91" stroke="#191514" stroke-width="0.85" stroke-linejoin="round"/>
+    <path d="M 70 151 L 74.5 139 L 79 151 Z" fill="#1E9F62" stroke="#191514" stroke-width="0.85" stroke-linejoin="round"/>
+    <path d="M 80 153 L 83.5 144 L 87 153 Z" fill="#139D91" stroke="#191514" stroke-width="0.8" stroke-linejoin="round"/>
+    <path d="M 157 148 L 162 133 L 167 148 Z" fill="#139D91" stroke="#191514" stroke-width="0.85" stroke-linejoin="round"/>
+    <path d="M 167 151 L 171 139 L 175 151 Z" fill="#8BC724" stroke="#191514" stroke-width="0.85" stroke-linejoin="round"/>
+    <path d="M 176 153 L 179.5 144 L 183 153 Z" fill="#139D91" stroke="#191514" stroke-width="0.8" stroke-linejoin="round"/>
+  </g>
+  <g id="layer-cloche-front">
+    <path d="M 50 158 L 50 114 C 50 71 79 55 120 55 C 161 55 190 71 190 114 L 190 158 Z" stroke="#191514" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M 58 112 C 60 85 75 69 98 63" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M 58 126 L 58 119" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g id="layer-pedestal">
+    <path d="M 101 174 C 101 187 94 196 80 202 L 80 208 L 160 208 L 160 202 C 146 196 139 187 139 174 Z" fill="#FFF9EC" stroke="#191514" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M 127 174 C 127 187 134 196 147 202 L 147 208 L 160 208 L 160 202 C 146 196 139 187 139 174 Z" fill="#FFB5CA" opacity="0.72"/>
+    <path d="M 111 177 C 111 187 107 194 100 201 M 120 177 L 120 201 M 129 177 C 129 187 133 194 140 201" stroke="#3D3532" stroke-width="0.72" opacity="0.6"/>
+    <path d="M 101 174 C 101 187 94 196 80 202 L 80 208 L 160 208 L 160 202 C 146 196 139 187 139 174 Z" stroke="#191514" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M 83 202 Q 120 205 157 202" stroke="#3D3532" stroke-width="0.85"/>
+    <path d="M 38 158.5 L 202 158.5 L 197 170.5 C 188 175.5 157 177.5 120 177.5 C 83 177.5 52 175.5 43 170.5 Z" fill="#FFF9EC" stroke="#191514" stroke-width="1.25" stroke-linejoin="round"/>
+    <path d="M 41 163.5 Q 120 168 199 163.5" stroke="#234ED8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 43 166.8 Q 120 171.2 197 166.8" stroke="#FFBE18" stroke-width="1.15" stroke-linecap="round"/>
+    <path d="M 38 158.5 Q 120 162.5 202 158.5" stroke="#191514" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 52 168 L 57 174.5 M 57 168 L 52 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 64 168 L 69 174.5 M 69 168 L 64 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 76 168 L 81 174.5 M 81 168 L 76 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 88 168 L 93 174.5 M 93 168 L 88 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 100 168 L 105 174.5 M 105 168 L 100 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 112 168 L 117 174.5 M 117 168 L 112 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 124 168 L 129 174.5 M 129 168 L 124 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 136 168 L 141 174.5 M 141 168 L 136 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 148 168 L 153 174.5 M 153 168 L 148 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 160 168 L 165 174.5 M 165 168 L 160 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 172 168 L 177 174.5 M 177 168 L 172 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/><path d="M 184 168 L 189 174.5 M 189 168 L 184 174.5" stroke="#3D3532" stroke-width="0.65" opacity="0.65"/>
+  </g>
+</svg>
