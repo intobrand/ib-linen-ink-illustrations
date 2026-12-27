@@ -1,5 +1,15 @@
 # Linen Ink Illustrations · Skill
 
+[Preview 30 illustrations](https://intobrand.design/illustrations/linen-ink-illustrations) · [Download finished files](https://intobrand.design/linen-ink-illustrations-assets.zip) · [License](LICENSE.txt)
+
+Install the standalone Skill for v1.1.0 with
+
+```sh
+npx skills add intobrand/ib-linen-ink-illustrations
+```
+
+The [Source ZIP](https://intobrand.design/linen-ink-illustrations-source.zip) includes the finished files and the Skill.
+
 Use this authoring skill to create new editorial SVG illustrations on light backgrounds. The six original examples in `examples/` are style anchors, not six additional products.
 
 1. Open this folder with your design agent and point it to `SKILL.md`.
@@ -15,6 +25,3 @@ Read `spec.json` for dimensions, palette, and stroke weights. Use `presets/canva
 ## Rights
 
 Licensed under the intobrand Free Commercial License (v1.0). You may use and modify the illustrations and companion skill in personal and commercial projects; see `LICENSE.txt` for the restrictions on standalone redistribution. Showcase layouts are for display only.
-
-
-Finished files are available separately at https://intobrand.design/linen-ink-illustrations-assets.zip . The full Source archive includes the assets and the Skill.
